@@ -1,0 +1,71 @@
+<!-- pages/booking/my/my.wxml - 我的预约 -->
+<view class="page-my-bookings">
+  <!-- 状态Tab -->
+  <view class="tabs">
+    <view
+      class="tab-item {{currentTab === item.key ? 'tab-active' : ''}}"
+      wx:for="{{tabs}}"
+      wx:key="key"
+      data-key="{{item.key}}"
+      bindtap="onTabTap"
+    >
+      {{item.name}}
+    </view>
+  </view>
+
+  <!-- 预约列表 -->
+  <view class="booking-list">
+    <view
+      class="booking-card card"
+      wx:for="{{bookingList}}"
+      wx:key="id"
+      data-courseid="{{item.course_id}}"
+      bindtap="onCourseTap"
+    >
+      <!-- 顶部：课程名 + 状态 -->
+      <view class="booking-header flex-between">
+        <text class="booking-course-name text-ellipsis">{{item.course ? item.course.name : '课程'}}</text>
+        <text class="tag {{item.status_class}}">{{item.status_text}}</text>
+      </view>
+
+      <!-- 中间：课程信息 -->
+      <view class="booking-body">
+        <image class="booking-cover" src="{{item.cover_url}}" mode="aspectFill" wx:if="{{item.cover_url}}" />
+        <view class="booking-detail">
+          <text class="booking-time" wx:if="{{item.course}}">📅 {{item.start_time_formatted}}</text>
+          <text class="booking-location" wx:if="{{item.course && item.course.location}}">📍 {{item.course.location}}</text>
+          <text class="booking-no">单号：{{item.booking_no}}</text>
+        </view>
+      </view>
+
+      <!-- 底部：金额 + 操作 -->
+      <view class="booking-footer flex-between">
+        <view class="booking-price">
+          <text class="price">
+            <text class="price-symbol">¥</text>
+            <text class="price-amount-sm">{{item.pay_amount_formatted}}</text>
+          </text>
+        </view>
+        <view class="booking-actions">
+          <button
+            class="btn-cancel"
+            wx:if="{{item.status === 2}}"
+            data-id="{{item.id}}"
+            catchtap="onCancelTap"
+          >取消预约</button>
+        </view>
+      </view>
+    </view>
+
+    <!-- 空状态 -->
+    <view class="empty-state" wx:if="{{!loading && bookingList.length === 0}}">
+      <text class="empty-icon">📋</text>
+      <text class="empty-text">暂无预约记录</text>
+      <navigator url="/pages/index/index" class="btn-primary btn-block go-book-btn">去预约课程</navigator>
+    </view>
+
+    <!-- 加载更多 -->
+    <view class="load-more" wx:if="{{loading}}">加载中...</view>
+    <view class="load-more" wx:elif="{{!hasMore && bookingList.length > 0}}">— 到底了 —</view>
+  </view>
+</view>

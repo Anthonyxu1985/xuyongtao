@@ -1,0 +1,181 @@
+/* pages/course/detail/detail.wxss */
+
+.page-detail {
+  padding-bottom: 0;
+}
+
+/* 封面图 */
+.cover-swiper {
+  width: 100%;
+  height: 420rpx;
+}
+
+.cover-image {
+  width: 100%;
+  height: 420rpx;
+}
+
+.cover-placeholder {
+  width: 100%;
+  height: 420rpx;
+  background-color: var(--bg-page);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 80rpx;
+}
+
+/* 基本信息区 */
+.info-section {
+  margin: 20rpx 32rpx;
+}
+
+.course-title {
+  font-size: 36rpx;
+  font-weight: 600;
+  color: var(--text-primary);
+  margin-bottom: 12rpx;
+}
+
+.course-rating {
+  display: flex;
+  align-items: center;
+  margin-bottom: 16rpx;
+}
+
+.rating-star {
+  font-size: 24rpx;
+  margin-right: 4rpx;
+}
+
+.rating-score {
+  font-size: 28rpx;
+  font-weight: 500;
+  color: var(--primary-color);
+  margin-right: 12rpx;
+}
+
+.rating-count {
+  font-size: 24rpx;
+  color: var(--text-hint);
+}
+
+.price-row {
+  padding-top: 12rpx;
+  border-top: 1rpx solid var(--border-color);
+}
+
+/* 课程信息项 */
+.info-item {
+  display: flex;
+  align-items: flex-start;
+  padding: 16rpx 0;
+}
+
+.info-icon {
+  font-size: 32rpx;
+  margin-right: 16rpx;
+  width: 44rpx;
+  text-align: center;
+}
+
+.info-content {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+}
+
+.info-label {
+  font-size: 24rpx;
+  color: var(--text-hint);
+  margin-bottom: 4rpx;
+}
+
+.info-value {
+  font-size: 28rpx;
+  color: var(--text-primary);
+}
+
+/* 名额进度条 */
+.slots-progress {
+  height: 8rpx;
+  background-color: var(--bg-page);
+  border-radius: 4rpx;
+  margin-top: 16rpx;
+  overflow: hidden;
+}
+
+.slots-progress-bar {
+  height: 100%;
+  background-color: var(--primary-color);
+  border-radius: 4rpx;
+  transition: width 0.3s;
+}
+
+.slots-tip {
+  margin-top: 12rpx;
+}
+
+/* 章节标题 */
+.section-title {
+  font-size: 30rpx;
+  font-weight: 500;
+  color: var(--text-primary);
+  margin-bottom: 16rpx;
+}
+
+/* 课程描述 */
+.description-content {
+  font-size: 28rpx;
+  color: var(--text-secondary);
+  line-height: 1.8;
+}
+
+/* 取消规则 */
+.cancel-rule {
+  padding: 16rpx;
+  background-color: #FFF8F0;
+  border-radius: 12rpx;
+}
+
+.info-hint {
+  font-size: 24rpx;
+  color: var(--warning-color);
+}
+
+/* 底部操作栏 */
+.bottom-bar {
+  position: fixed;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  background-color: var(--bg-card);
+  padding: 16rpx 32rpx;
+  padding-bottom: calc(16rpx + env(safe-area-inset-bottom));
+  box-shadow: 0 -2rpx 12rpx rgba(0, 0, 0, 0.06);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  z-index: 100;
+}
+
+.bottom-bar-left {
+  flex: 1;
+}
+
+.bottom-bar-right {
+  margin-left: 24rpx;
+}
+
+.book-btn {
+  min-width: 240rpx;
+  padding: 20rpx 48rpx;
+}
+
+.loading-page {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 60vh;
+  color: var(--text-hint);
+}

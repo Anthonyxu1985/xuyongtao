@@ -1,0 +1,147 @@
+/* pages/booking/confirm/confirm.wxss */
+
+.page-confirm {
+  padding-bottom: 0;
+}
+
+/* 课程摘要 */
+.course-summary {
+  display: flex;
+  flex-direction: row;
+  margin: 20rpx 32rpx;
+}
+
+.summary-cover {
+  width: 160rpx;
+  height: 120rpx;
+  border-radius: 12rpx;
+  margin-right: 20rpx;
+  flex-shrink: 0;
+}
+
+.summary-placeholder {
+  width: 160rpx;
+  height: 120rpx;
+  border-radius: 12rpx;
+  margin-right: 20rpx;
+  background-color: var(--bg-page);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 48rpx;
+  flex-shrink: 0;
+}
+
+.summary-info {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+
+.summary-name {
+  font-size: 30rpx;
+  font-weight: 500;
+  color: var(--text-primary);
+}
+
+.summary-time,
+.summary-location {
+  font-size: 24rpx;
+  color: var(--text-secondary);
+  margin-top: 8rpx;
+}
+
+/* 表单区域 */
+.form-section {
+  margin: 20rpx 32rpx;
+}
+
+.form-item {
+  display: flex;
+  align-items: center;
+  padding: 20rpx 0;
+  border-bottom: 1rpx solid var(--border-color);
+}
+
+.form-item:last-child {
+  border-bottom: none;
+}
+
+.form-label {
+  font-size: 28rpx;
+  color: var(--text-primary);
+  width: 140rpx;
+  flex-shrink: 0;
+}
+
+.form-input {
+  flex: 1;
+  font-size: 28rpx;
+  color: var(--text-primary);
+}
+
+/* 价格明细 */
+.price-section {
+  margin: 20rpx 32rpx;
+}
+
+.price-row-item {
+  padding: 12rpx 0;
+}
+
+.price-label {
+  font-size: 28rpx;
+  color: var(--text-secondary);
+}
+
+.price-value {
+  font-size: 28rpx;
+  color: var(--text-primary);
+}
+
+.total-label {
+  font-weight: 500;
+  color: var(--text-primary);
+}
+
+.total-price .price-amount {
+  font-size: 36rpx;
+}
+
+/* 取消规则 */
+.rule-section {
+  margin: 20rpx 32rpx;
+}
+
+.rule-text {
+  font-size: 24rpx;
+  color: var(--warning-color);
+  line-height: 1.6;
+}
+
+/* 底部操作栏 */
+.bottom-bar {
+  position: fixed;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  background-color: var(--bg-card);
+  padding: 16rpx 32rpx;
+  padding-bottom: calc(16rpx + env(safe-area-inset-bottom));
+  box-shadow: 0 -2rpx 12rpx rgba(0, 0, 0, 0.06);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  z-index: 100;
+}
+
+.bottom-price {
+  display: flex;
+  align-items: baseline;
+}
+
+.pay-btn {
+  min-width: 300rpx;
+  padding: 20rpx 40rpx;
+}

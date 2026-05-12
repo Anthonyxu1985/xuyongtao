@@ -1,0 +1,127 @@
+/* pages/mine/mine.wxss */
+
+.page-mine {
+  min-height: 100vh;
+  background-color: var(--bg-page);
+}
+
+/* 用户信息区 */
+.user-header {
+  background: linear-gradient(135deg, var(--primary-color), var(--primary-light));
+  padding: 60rpx 32rpx 40rpx;
+}
+
+.user-info-card {
+  display: flex;
+  align-items: center;
+}
+
+.user-avatar {
+  width: 120rpx;
+  height: 120rpx;
+  border-radius: 60rpx;
+  border: 4rpx solid rgba(255, 255, 255, 0.5);
+  margin-right: 24rpx;
+  background-color: #FFFFFF;
+}
+
+.user-detail {
+  flex: 1;
+}
+
+.user-name {
+  font-size: 36rpx;
+  font-weight: 600;
+  color: #FFFFFF;
+  display: block;
+  margin-bottom: 8rpx;
+}
+
+.login-btn {
+  display: inline-block;
+  font-size: 24rpx;
+  color: var(--primary-color);
+  background-color: #FFFFFF;
+  border-radius: 24rpx;
+  padding: 6rpx 24rpx;
+  line-height: 1.4;
+}
+
+.user-phone {
+  font-size: 24rpx;
+  color: rgba(255, 255, 255, 0.8);
+}
+
+/* 快捷入口 */
+.shortcuts {
+  display: flex;
+  justify-content: space-around;
+  margin: 24rpx 32rpx;
+  padding: 32rpx 0;
+}
+
+.shortcut-item {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.shortcut-icon {
+  font-size: 48rpx;
+  margin-bottom: 8rpx;
+}
+
+.shortcut-name {
+  font-size: 24rpx;
+  color: var(--text-secondary);
+}
+
+/* 功能列表 */
+.func-list {
+  margin: 0 32rpx 24rpx;
+}
+
+.func-item {
+  display: flex;
+  align-items: center;
+  padding: 28rpx 0;
+  border-bottom: 1rpx solid var(--border-color);
+}
+
+.func-item:last-child {
+  border-bottom: none;
+}
+
+.func-icon {
+  font-size: 36rpx;
+  margin-right: 16rpx;
+  width: 44rpx;
+  text-align: center;
+}
+
+.func-name {
+  flex: 1;
+  font-size: 28rpx;
+  color: var(--text-primary);
+}
+
+.func-arrow {
+  font-size: 32rpx;
+  color: var(--text-hint);
+}
+
+/* 退出登录 */
+.logout-section {
+  margin: 48rpx 32rpx;
+}
+
+.logout-btn {
+  width: 100%;
+  font-size: 28rpx;
+  color: var(--danger-color);
+  background-color: var(--bg-card);
+  border-radius: 44rpx;
+  padding: 20rpx 0;
+  text-align: center;
+  border: 1rpx solid var(--danger-color);
+}
